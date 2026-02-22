@@ -1,0 +1,3 @@
+ [92mEsse é o minimo de energia produzida durante os 30 dias 20KWh[0m
+ [93mEssa é a média de energia produzida durante os 30 dias 118.0KWh[0m
+ [92mEsse é o máximo de energia produzida durante os 30 dias 216KWh[0m
